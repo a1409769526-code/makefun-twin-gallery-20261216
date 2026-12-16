@@ -1,5 +1,11 @@
 # Twin Gallery — Spot the Difference
 
+[![make.fun competition](https://make.fun/badge/best-spot-the-difference-game-20261216-0400.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261216-0400)
+[![rank](https://make.fun/badge/best-spot-the-difference-game-20261216-0400/a1409769526-code/makefun-twin-gallery-20261216/rank.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261216-0400)
+[![reward](https://make.fun/badge/best-spot-the-difference-game-20261216-0400/a1409769526-code/makefun-twin-gallery-20261216/reward.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261216-0400)
+
+Entered in [Make the best spot the difference game](https://make.fun/bounty/best-spot-the-difference-game-20261216-0400) on make.fun.
+
 ![Twin Gallery gameplay](screenshots/1-cover.jpg)
 
 Two paintings. A handful of lies. Find them all.
